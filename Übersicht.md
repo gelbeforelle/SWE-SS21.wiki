@@ -33,6 +33,8 @@ Beleuchtet werden soll die Frage, was Lehrende davon abhält, interaktive Tests 
 * Interpretation verschiedener Fragetypen in IMS QTI
 * Integration von Maxima zur Auswertung von Formeln
 
+![Erstentwurf Klassen](https://i.imgur.com/FRNUVbw.png)
+
 
 
 
