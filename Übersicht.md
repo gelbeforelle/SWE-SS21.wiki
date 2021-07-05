@@ -4,7 +4,7 @@
 
 ## 2 Grundlegende Funktionsweise
 ### 2.1 Bestehende Software und Bibliotheken
-
+Informationen zu bestehenden Ansätzen ist [hier](https://github.com/gelbeforelle/SWE-SS21/wiki/Bestehender-Code-und-Software) zu finden.
 ### 2.2 Verbesserungsansätze
 <p>Die Intension hinter der Erstellung eines neuen Tools zur Generierug von ONYX Lerninhalten ist die Integration bestehender Lerninhalte in eine digitale Umgebung.  </p>
 <p>In einem idealen Szenario könnten Inhalte über Test-Features in OPAL bereits vor Live-Übungen vermittelt werden. Somit wäre es den Lehrenden möglich, aktiver auf Fehlerschwerpunkte einzugehen. Studierende hätten ein sofortiges Feedback zu ihrer Lösung und könnten, sollte diese falsch sein, bereits selbstständig Missverständnisse ermitteln.  </p>
