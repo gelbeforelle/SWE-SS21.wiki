@@ -7,7 +7,7 @@
 
 ### 2.2 Verbesserungsansätze
 <p>Die Intension hinter der Erstellung eines neuen Tools zur Generierug von ONYX Lerninhalten ist die Integration bestehender Lerninhalte in eine digitale Umgebung.  </p>
-<p>In einem idealen Szenario könnten Inhalte über Test-Features in OPAL bereits vor Live-Übungen vermittelt werden. Somit wäre es den Lehrenden möglich, aktiver auf Fehlerschwerpunkte einzugehen. Studierende hätten ein sofortiges Feedback zu ihrer Lösung und könnten, sollte diese falsch sein, bereits selbstständig Misverständnisse ermitteln.  </p>
+<p>In einem idealen Szenario könnten Inhalte über Test-Features in OPAL bereits vor Live-Übungen vermittelt werden. Somit wäre es den Lehrenden möglich, aktiver auf Fehlerschwerpunkte einzugehen. Studierende hätten ein sofortiges Feedback zu ihrer Lösung und könnten, sollte diese falsch sein, bereits selbstständig Missverständnisse ermitteln.  </p>
 <p>Die eigentliche Art der Optimierung der Online-Lehrangebote soll jedoch nicht Kern dieser Agrumentation sein.  
 Beleuchtet werden soll die Frage, was Lehrende davon abhält, interaktive Tests in ihren Veranstaltungen zu nutzen. Nach eigener Recherche zu Möglichkeiten der Erstellung ist uns besonders der Aufwand aufgefallen, Fragen manuell digitalisieren zu müssen. Es existieren zwar sowohl Tools wie ONYX Suite und Standards wie IMS QTI, welche den Import in OPAL ermöglichen, jedoch ist ihre Verbreitung sehr begrenzt und die Bedinung oft mit der Hürde zusätzlicher Programme verbunden.</p>
 
