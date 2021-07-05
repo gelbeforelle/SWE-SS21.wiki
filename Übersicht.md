@@ -24,10 +24,15 @@ Beleuchtet werden soll die Frage, was Lehrende davon abhält, interaktive Tests 
 4. Ausgabe als IMS QTI-konforme XML-Datei und Upload in ONYX
 ![Anwendungsszenario](http://www.plantuml.com/plantuml/png/TLBRQXin47tNLmmkbCHWGvkx2IOb3JHGjxHEQ0fvcKgJjR0qMgHPPvFIVwzMTfqr9GzZ2yxikHpc8Wb6QRnJQMcvneWUK4k8Stbo1FX8ANXIgacaCH7Spjy19XXyhOdXRlOPziOcw7PVZKPgEBngXJZPm507op8SmYTRBLmU0VF4wAs6h25fq6TyNnXd69SGaKtmzfaC52z2CQazEwOnw2P9yA3HwSQXT2A2QPdsTxWENhYGqoD5onMG8qyi_vXyuyJMZa0lWjK4lq9BXIQI5kGg8uFBDr37e2brQGRmkoTnM2I-4nhOjf2hQsJGMpegIvU1LnHB8Gyn-9Tz2V3jvhfxlbRS1xD2rcJWXfB0rIO1_B3F64tsUhkLEjv4Rgr7y2WB8AuiKz_EoSQEpx5R44hRCZv6hE1j_WirO4vRSL7QRVLqBK768kZ0Gfp3_b7QXSPa-6nz4bz-tjqpySh6m1t7FUzTp-Obw4E87Wlf91kF4nXDoocfxcSydfOhcC3vENL5cEcq1npy3vIl3rMUzVD8vTci7--izu2Jru3JNQ0WXVPCNH2Rnhk_)
 ### 2.4 Entwicklungsschwerpunkte
-<p>Folgende Probleme sollen bei der Entwicklung gelöst werden:</p>  
+<p>Folgende Probleme sollen bei der Entwicklung gelöst werden: </p> 
+
 * Dekomprimierung und einlesen von .docx Dateien (Office Open XML)
-* Erkennung von XML-Strukturen und Umsetzung in Klassen
+* Erkennung von XML-Strukturen und Umsetzung in Klassen  
 * Verarbeitung in Abhängigkeit der Formatierung zu QTI-konformen XML Dateien
 * Behandlung von "besonderen Strukturen" in Dokumenten (Bilder, Tabellen, ...)
 * Interpretation verschiedener Fragetypen in IMS QTI
 * Integration von Maxima zur Auswertung von Formeln
+
+
+
+
