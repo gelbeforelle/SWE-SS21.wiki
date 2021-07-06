@@ -18,7 +18,8 @@ Um Open Office XML zu lesen gibt es eine Vielzahl an Möglichkeiten. Microsoft s
 
 ### 1.2 IMS QTI Formatierung
 Der IMS QTI Standard für XML Dokumente wird bereits von vielen Programmen genutzt. Dazu gehören die [QTI SDK](https://github.com/oat-sa/qti-sdk), [Moodle](https://github.com/moodle/moodle) oder eben ONYX. Aufgrund ihrer Komplexität lassen sie sich nur begrenzt als Referenz verwenden.
-Eine ausgiebige Liste lässt sich auf [Wikipedia](https://en.wikipedia.org/wiki/QTI) finden. 
+Eine ausgiebige Liste lässt sich auf [Wikipedia](https://en.wikipedia.org/wiki/QTI) finden.  
+Die Dokumentation zu QTI ist [hier](http://www.imsglobal.org/spec/qti/v3p0/guide#h.vc15ylnm99k8) zu finden.
 
 ### 1.3 Maxima Math Engine
 
