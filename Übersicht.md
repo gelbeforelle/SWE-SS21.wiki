@@ -31,7 +31,7 @@ Folgende Probleme sollen bei der Entwicklung gelöst werden:
 * Verarbeitung in Abhängigkeit der Formatierung zu QTI-konformen XML Dateien
 * Behandlung von "besonderen Strukturen" in Dokumenten (Bilder, Tabellen, ...)
 * Interpretation verschiedener Fragetypen in IMS QTI
-* Integration von Maxima zur Auswertung von Formeln
+* Integration von [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima) zur Auswertung von Formeln
 
 Folgender Erstentwurf soll das Prinzip verdeutlichen. Als Grundlage des XML Parsers dient die [XMLReader Klasse](https://github.com/gelbeforelle/SWE-SS21/wiki/Bestehender-Code-und-Software)
 ![Erstentwurf Klassen](https://i.imgur.com/FRNUVbw.png)
