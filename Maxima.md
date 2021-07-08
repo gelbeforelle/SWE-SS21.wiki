@@ -1,4 +1,3 @@
-# MAXIMA
 ## Was ist Maxima?
 Maxima ist eine weiterentwickelte Version des in den 1960ern am MIT mit CommonLisp entwickelten Computeralgebrasystems "Macsyma". <br>
 Es lassen sich primär algebraische Ausdrücke darstellen und ausführen, aber auch Dokumentation mithilfe von Textzeilen, Überschriften, Bildern, ... einfügen. <br>
