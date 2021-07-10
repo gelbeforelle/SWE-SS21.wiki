@@ -23,5 +23,5 @@ Die Dokumentation zu QTI ist [hier](http://www.imsglobal.org/spec/qti/v3p0/guide
 
 ### 1.3 Maxima Math Engine
 
-Die Maxima Math Engine erlaubt, neben vielen weiteren CAS Features, die Auswertung von Formeln. Maxima erlaubt es, Ausdrücke auf Äquivalenz zu überprüfen und ermöglicht so die Eingabe von automatisch bewerteten Formeln.
+Die [Maxima Math Engine](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima) erlaubt, neben vielen weiteren CAS Features, die Auswertung von Formeln. Maxima erlaubt es, Ausdrücke auf Äquivalenz zu überprüfen und ermöglicht so die Eingabe von automatisch bewerteten Formeln.
 Maxima wird von vielen Programmen für verschiedene mathematische Aufgaben genutzt. Praktischerweise lässt sich hierfür die Export Funktion der ONYX Suite für die sonst schlecht dokumentierte Einbindung in QTI als Referenz verwenden.
