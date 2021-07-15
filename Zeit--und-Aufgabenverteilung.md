@@ -17,7 +17,7 @@ Zunächst muss die xml-Datei zum Word-Dokument extrahiert werden, um den Inhalt 
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: gering <br>
 **Aktueller Stand der Bearbeitung**: <br>
-...
+abgeschlossen ✔️
 
 # Einlesen der xml-Datei und Erfassen der Texte und Formatierungen
 Die xml-Datei muss zunächst Schritt für Schritt nach Befehlen abgesucht werden.
@@ -27,7 +27,7 @@ Die Befehle sollen vom Programm erkannt werden und in eine Klassenhierarchie ein
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: hoch <br>
 **Aktueller Stand der Bearbeitung**: <br>
-...
+in Planung
 
 # Auswertung der Formatierung
 ## Auswertung in C#
@@ -62,12 +62,21 @@ Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert un
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: mittel? <br>
 **Aktueller Stand der Bearbeitung**: <br>
-...
+offen ❗
 
-# ggf. Integrierung von Maxima
+# Optionale Features
+
+## Integration Maxima
 siehe [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima#welche-funktionen-sind-f%C3%BCr-uns-relevant)
 
 **Zuständigkeit**: @hannah-knst <br>
 **Zeitaufwand**: mittel <br>
 **Aktueller Stand der Bearbeitung**: <br>
 einlesen zur Funktionsweise von Maxima (in Onyx)
+
+## GUI
+
+**Zuständigkeit**: @gelbeforelle <br>
+**Zeitaufwand**: mittel <br>
+**Aktueller Stand der Bearbeitung**: <br>
+in Besprechung
