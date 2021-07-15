@@ -9,9 +9,7 @@
 * **automatische** oder **manuelle** Auswertung der Fragen <br>
 -> entweder bereits in Word, oder erst nach Aufforderung in unserem Programm
 * Wie werden die Fragen strukturiert?
--> Bei OPAL braucht ein Test _parts_, _sections_ und _items_
-
-[Beispielschema von OPAL](https://prnt.sc/1begihc)
+-> Bei OPAL braucht ein Test _parts_, _sections_ und _items_: [Beispielschema von OPAL](https://prnt.sc/1begihc)
 
 # Umsetzung
 ## Text
