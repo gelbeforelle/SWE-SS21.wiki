@@ -11,7 +11,7 @@
 * Wie werden die Fragen strukturiert?
 -> Bei OPAL braucht ein Test _parts_, _sections_ und _items_
 
-![Bsp. von OPAL:](https://prnt.sc/1begihc)
+[Beispielschema von OPAL](https://prnt.sc/1begihc)
 
 # Umsetzung
 ## Text
