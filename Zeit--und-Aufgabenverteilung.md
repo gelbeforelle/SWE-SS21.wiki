@@ -65,7 +65,7 @@ Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert un
 ...
 
 # ggf. Integrierung von Maxima
-siehe [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima)
+siehe [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima#welche-funktionen-sind-f%C3%BCr-uns-relevant)
 
 **Zuständigkeit**: @hannah-knst <br>
 **Zeitaufwand**: mittel <br>
