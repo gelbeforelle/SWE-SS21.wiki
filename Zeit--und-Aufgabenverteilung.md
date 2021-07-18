@@ -27,7 +27,7 @@ Die Befehle sollen vom Programm erkannt werden und in eine Klassenhierarchie ein
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: hoch <br>
 **Aktueller Stand der Bearbeitung**: <br>
-in Planung
+abgeschlossen ✔️
 
 # Auswertung der Formatierung
 ## Auswertung in C#
@@ -62,7 +62,7 @@ Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert un
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: mittel? <br>
 **Aktueller Stand der Bearbeitung**: <br>
-offen ❗
+in Arbeit
 
 # Optionale Features
 
