@@ -11,6 +11,15 @@
 * Ausgabe/Speichern als Onyx-Dokument zum Hochladen auf Opal <br>
 * ggf. Integrierung von Maxima <br>
 
+## Programmablauf
+
+![Programmablauf](https://i.imgur.com/r2E846D.png)
+
+* Xml Parser liest formatierte Strings ein und speichert sie in Klassen des Ixml Interface (vorerst Paragraph)
+* Paragraphs werden zur "Auswertung der Formatierung" weitergegeben
+* Markierte Fragen werden hier erkannt und zusammen mit dem Fragentext an eine Output Klasse gegeben
+* Diese generiert in einer Datei das QTI XML Dokument
+
 # Extrahieren der xml-Datei
 Zunächst muss die xml-Datei zum Word-Dokument extrahiert werden, um den Inhalt und Formatierungen auslesen zu können.
 
