@@ -58,6 +58,7 @@ Dazu soll ein Tutorial.md erstellt werden, indem sämtliche Funktionen genannt u
 noch nicht begonnen
 
 # Umwandlung in Onyx-Code
+
 Die nun erkannten Funktionen einzelner Abschnitte müssen in Onyx-Code umgewandelt werden.
 
 **Zuständigkeit**: @hannah-knst <br>
@@ -65,13 +66,13 @@ Die nun erkannten Funktionen einzelner Abschnitte müssen in Onyx-Code umgewande
 **Aktueller Stand der Bearbeitung**: <br>
 einlesen zu Onyx-Code
 
-# Ausgabe/Speichern als Onyx-Dokument zum Hochladen auf Opal ???
-Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert und soll letztendlich als eine Code-Datei ausgegeben/gespeichert werden.
+# ~~Ausgabe/Speichern als Onyx-Dokument zum Hochladen auf Opal ???~~
+~~Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert und soll letztendlich als eine Code-Datei ausgegeben/gespeichert werden.~~
 
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: mittel? <br>
 **Aktueller Stand der Bearbeitung**: <br>
-in Arbeit
+abgebrochen und in "Umwandlung zu ONYX-Code" vereint 
 
 # Optionale Features
 
