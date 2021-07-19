@@ -89,4 +89,4 @@ einlesen zur Funktionsweise von Maxima (in Onyx)
 **Zuständigkeit**: @gelbeforelle <br>
 **Zeitaufwand**: mittel <br>
 **Aktueller Stand der Bearbeitung**: <br>
-in Besprechung
+Proof of concept in gui branch
