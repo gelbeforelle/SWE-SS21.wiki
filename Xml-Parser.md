@@ -3,7 +3,7 @@ Der Parser liest eine XML-Datei `word/document.xml` aus dem OOXML-Verzeichnis. E
 
 # 2 Ablauf beim Parsen
 
-![Aktivitätsdiagramm Parser](https://i.imgur.com/RkS30LQ.png)
+![Aktivitätsdiagramm Parser](https://i.imgur.com/USkU4tk.png)
 
 An diesem Bild soll veranschaulicht werden, wie der Parser einen Absatz des Xml-Dokuments durchläuft:
 
