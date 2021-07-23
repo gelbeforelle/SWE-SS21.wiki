@@ -66,6 +66,13 @@ Die nun erkannten Funktionen einzelner Abschnitte müssen in Onyx-Code umgewande
 **Aktueller Stand der Bearbeitung**: <br>
 einlesen zu Onyx-Code
 
+## Methoden zur Erstellung Qti-formatierter strings
+**Zuständigkeit**: @gelbeforelle <br>
+**Zeitaufwand**: mittel <br>
+**Aktueller Stand der Bearbeitung**: <br>
+Vorabversion im qti-output branch 🟡
+ 
+
 # ~~Ausgabe/Speichern als Onyx-Dokument zum Hochladen auf Opal ???~~
 ~~Der Onyx-Code der einzelnen Abschnitte wird nun zusammengefasst, strukturiert und soll letztendlich als eine Code-Datei ausgegeben/gespeichert werden.~~
 
