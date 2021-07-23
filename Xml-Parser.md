@@ -1,6 +1,8 @@
 # 1 Aufgaben des Parsers
 Der Parser liest eine XML-Datei `word/document.xml` aus dem OOXML-Verzeichnis. Er liest iterativ jedes XML-Element aus und trägt es, sofern es von Relevanz ist, in eine Instanz von fString ein. Zu letzt vereint er die fString Instanzen in einer Paragraph-Klasse.
 
+Eine gute Quelle zum Office Open XML Standard finden Sie [hier](http://officeopenxml.com/WPcontentOverview.php).
+
 # 2 Ablauf beim Parsen
 
 ![Aktivitätsdiagramm Parser](https://i.imgur.com/USkU4tk.png)
