@@ -83,13 +83,14 @@ abgebrochen und in "Umwandlung zu ONYX-Code" vereint
 
 # Optionale Features
 
-## Integration Maxima
-siehe [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima#welche-funktionen-sind-f%C3%BCr-uns-relevant)
+## ~~Integration Maxima~~
+~~siehe [Maxima](https://github.com/gelbeforelle/SWE-SS21/wiki/Maxima#welche-funktionen-sind-f%C3%BCr-uns-relevant)~~
 
 **Zuständigkeit**: @hannah-knst <br>
 **Zeitaufwand**: mittel <br>
 **Aktueller Stand der Bearbeitung**: <br>
 einlesen zur Funktionsweise von Maxima (in Onyx)
+auf unbestimmte Zeit ausgesetzt
 
 ## GUI
 
